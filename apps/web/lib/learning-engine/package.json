@@ -1,0 +1,10 @@
+{
+  "name": "auto-research-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Continuous self-improvement engine using Karpathy-style training loops",
+  "main": "index.ts",
+  "dependencies": {
+    "openai": "^4.28.0"
+  }
+}

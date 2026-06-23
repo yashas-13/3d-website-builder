@@ -1,0 +1,51 @@
+export const PLANS = {
+  free: {
+    name: 'Free',
+    price: 0,
+    sites: 1,
+    aiGenerations: 5,
+    sceneNodes: 50,
+    customDomain: false,
+    exportCode: false,
+    removeBranding: false,
+    teamSeats: 1,
+    support: 'community',
+  },
+  pro: {
+    name: 'Pro',
+    price: 19,
+    sites: 10,
+    aiGenerations: 100,
+    sceneNodes: 200,
+    customDomain: true,
+    exportCode: true,
+    removeBranding: false,
+    teamSeats: 3,
+    support: 'priority',
+  },
+  business: {
+    name: 'Business',
+    price: 49,
+    sites: -1, // unlimited
+    aiGenerations: -1,
+    sceneNodes: -1,
+    customDomain: true,
+    exportCode: true,
+    removeBranding: true,
+    teamSeats: 10,
+    support: 'dedicated',
+  },
+} as const;
+
+export const SECTION_TEMPLATES: Record<string, { label: string; icon: string }> = {
+  hero: { label: 'Hero Section', icon: 'LayoutDashboard' },
+  features: { label: 'Features Grid', icon: 'LayoutGrid' },
+  'case-study': { label: 'Case Study', icon: 'FileText' },
+  marquee: { label: 'Logo Marquee', icon: 'AlignJustify' },
+  'pill-tags': { label: 'Pill Tags', icon: 'Tags' },
+  gallery: { label: 'Gallery', icon: 'Images' },
+  stats: { label: 'Stats Counter', icon: 'BarChart3' },
+  pricing: { label: 'Pricing Cards', icon: 'CreditCard' },
+  cta: { label: 'Call to Action', icon: 'MousePointerClick' },
+  footer: { label: 'Footer', icon: 'Copyright' },
+};

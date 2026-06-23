@@ -1,0 +1,3 @@
+display_name: "Auto-Research Engine"
+short_description: "Continuous self-improvement through Karpathy-style training loops — learns from mistakes, generates skills, perfects execution"
+default_prompt: "Start the auto-research engine and continuously improve our 3D website builder by learning from mistakes and generating new skills"

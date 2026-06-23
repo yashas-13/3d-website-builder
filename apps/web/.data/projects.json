@@ -1,0 +1,52 @@
+[
+  {
+    "_id": "demo_verteal_website",
+    "userId": "id_1782214954674_m815ey",
+    "title": "Verteal - Immersive 3D Data Visualization",
+    "sceneConfig": "{\"nodes\": [], \"sections\": [{\"id\": \"section-0\", \"type\": \"hero-tech\", \"label\": \"Hero\", \"heading\": \"Visualize Your World in 3D\", \"subtitle\": \"Transform complex data into intuitive, interactive 3D experiences with Verteal's cutting-edge visualization platform.\", \"cta\": {\"text\": \"Explore Solutions\", \"url\": \"#solutions\"}, \"backgroundType\": \"particles\", \"animations\": [{\"type\": \"fadeInUp\", \"duration\": 0.9, \"stagger\": 0.1}], \"nodes\": []}, {\"id\": \"section-1\", \"type\": \"features-alt-rows\", \"label\": \"Capabilities\", \"heading\": \"Unleash the Power of Immersive Data\", \"subtitle\": \"Verteal empowers you to see, understand, and interact with your data like never before.\", \"cta\": {\"text\": \"Learn More\", \"url\": \"#features\"}, \"backgroundType\": \"solid\", \"animations\": [{\"type\": \"fadeInUp\", \"duration\": 0.9, \"stagger\": 0.1}], \"nodes\": []}, {\"id\": \"section-2\", \"type\": \"features-timeline\", \"label\": \"Workflow\", \"heading\": \"From Raw Data to Insightful 3D\", \"subtitle\": \"Our streamlined process ensures a seamless journey from data ingestion to stunning visualizations.\", \"cta\": {\"text\": \"See Our Process\", \"url\": \"#process\"}, \"backgroundType\": \"particles\", \"animations\": [{\"type\": \"fadeInUp\", \"duration\": 0.9, \"stagger\": 0.1}], \"nodes\": []}, {\"id\": \"section-3\", \"type\": \"features-grid\", \"label\": \"Applications\", \"heading\": \"Solutions Tailored for Every Industry\", \"subtitle\": \"Verteal's adaptable platform drives innovation across diverse sectors.\", \"cta\": {\"text\": \"Discover Your Solution\", \"url\": \"#industries\"}, \"backgroundType\": \"solid\", \"animations\": [{\"type\": \"fadeInUp\", \"duration\": 0.9, \"stagger\": 0.1}], \"nodes\": []}, {\"id\": \"section-4\", \"type\": \"testimonial-cards\", \"label\": \"Impact\", \"heading\": \"Trusted by Industry Leaders\", \"subtitle\": \"See how Verteal is transforming data visualization for our partners.\", \"cta\": {\"text\": \"Read Case Studies\", \"url\": \"#testimonials\"}, \"backgroundType\": \"particles\", \"animations\": [{\"type\": \"fadeInUp\", \"duration\": 0.9, \"stagger\": 0.1}], \"nodes\": []}, {\"id\": \"section-5\", \"type\": \"cta-particles\", \"label\": \"Get Started\", \"heading\": \"Ready to Visualize Your Future?\", \"subtitle\": \"Connect with our experts to explore how Verteal can elevate your data strategy.\", \"cta\": {\"text\": \"Request a Demo\", \"url\": \"#contact\"}, \"backgroundType\": \"solid\", \"animations\": [{\"type\": \"fadeInUp\", \"duration\": 0.9, \"stagger\": 0.1}], \"nodes\": []}], \"settings\": {\"background\": \"#000000\", \"environment\": \"studio\", \"postProcessing\": [\"bloom\", \"toneMapping\"]}}",
+    "components": [
+      "hero-tech",
+      "features-alt-rows",
+      "features-timeline",
+      "features-grid",
+      "testimonial-cards",
+      "cta-particles",
+      "wireframe-globe",
+      "glass-button",
+      "particle-background",
+      "text-reveal",
+      "hover-lift-card",
+      "pill-tags",
+      "gradient-text",
+      "floating-torus-knot"
+    ],
+    "publishedSlug": null,
+    "publishedUrl": null,
+    "createdAt": "2026-06-23T12:55:00.000Z",
+    "updatedAt": "2026-06-23T12:55:00.000Z"
+  },
+  {
+    "_id": "demo_project_2",
+    "userId": "id_1782214954674_m815ey",
+    "title": "My First 3D Website",
+    "sceneConfig": "{\"nodes\": [], \"sections\": [], \"settings\": {\"background\": \"#000\", \"environment\": \"studio\", \"postProcessing\": []}}",
+    "createdAt": "2026-06-23T13:00:00.000Z",
+    "updatedAt": "2026-06-23T13:00:00.000Z"
+  },
+  {
+    "userId": "id_1782214954674_m815ey",
+    "title": "Verteal - AI Generated Site",
+    "sceneConfig": "{\"nodes\":[],\"sections\":[],\"settings\":{\"background\":\"#000\",\"environment\":\"studio\",\"postProcessing\":[]}}",
+    "createdAt": "2026-06-23T13:43:25.668Z",
+    "updatedAt": "2026-06-23T13:43:25.668Z",
+    "_id": "id_1782222205668_rf1qsq"
+  },
+  {
+    "userId": "id_1782214954674_m815ey",
+    "title": "Verteal - AI Generated Demo",
+    "sceneConfig": "{\"nodes\":[],\"sections\":[],\"settings\":{\"background\":\"#000\",\"environment\":\"studio\",\"postProcessing\":[]}}",
+    "createdAt": "2026-06-23T13:55:10.932Z",
+    "updatedAt": "2026-06-23T13:55:10.932Z",
+    "_id": "id_1782222910932_4rot2e"
+  }
+]

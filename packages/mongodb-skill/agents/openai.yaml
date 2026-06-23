@@ -1,0 +1,3 @@
+display_name: "MongoDB Database"
+short_description: "Zero-config MongoDB with in-memory server, username/password auth, and automatic fallback from external connection"
+default_prompt: "Set up MongoDB for my project with username/password authentication and in-memory server fallback"

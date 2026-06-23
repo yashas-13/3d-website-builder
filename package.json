@@ -1,0 +1,13 @@
+{
+  "name": "3d-builder-saas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd apps/web && pnpm dev",
+    "build": "cd apps/web && pnpm build",
+    "start": "cd apps/web && pnpm start",
+    "db:push": "cd apps/web && pnpm db:push",
+    "db:generate": "cd apps/web && pnpm db:generate",
+    "db:studio": "cd apps/web && pnpm db:studio"
+  }
+}
